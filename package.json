@@ -1,0 +1,16 @@
+{
+  "name": "my-electron-app",
+  "productName": "my-electron-app",
+  "description": "My Electron application description",
+  "keywords": [],
+  "main": "./main.js",
+  "version": "1.0.0",
+  "author": "Osmar",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "electron": "40.8.0"
+  }
+}

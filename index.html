@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora IMC</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="container">
+    <h2>Calculadora de IMC</h2>
+
+    <input type="text" id="nombre" placeholder="Nombre">
+    <input type="number" id="peso" placeholder="Peso (kg)">
+    <input type="number" id="altura" placeholder="Altura (m)">
+
+    <button id="guardarbtn">Calcular</button>
+
+    <p id="resultado"></p>
+
+    <h3>Historial</h3>
+    <ul id="historial"></ul>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

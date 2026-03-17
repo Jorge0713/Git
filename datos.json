@@ -1,0 +1,32 @@
+[
+  {
+    "nombre": "Jorge",
+    "peso": 80,
+    "altura": 1.9,
+    "imc": 22.1606648199446
+  },
+  {
+    "nombre": "Arturo",
+    "peso": 90,
+    "altura": 1.5,
+    "imc": 40
+  },
+  {
+    "nombre": "Rafael",
+    "peso": 101,
+    "altura": 1.6,
+    "imc": 39.45312499999999
+  },
+  {
+    "nombre": "Benito",
+    "peso": 90,
+    "altura": 1.3,
+    "imc": 53.25443786982248
+  },
+  {
+    "nombre": "Juan",
+    "peso": 49,
+    "altura": 1.4,
+    "imc": 25.000000000000004
+  }
+]
